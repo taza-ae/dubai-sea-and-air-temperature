@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this study and acknowledge the providers listed in NOTICE.md."
+type: software
+title: "How much warmer is the sea off Dubai in autumn at similar air temperatures?"
+abstract: "In 37 years the closest spring and autumn months in Dubai had mean coastal air temperatures within 1 °C. The autumn sea estimate was warmer every time, by a median 3.60 °C. Each monthly sea estimate samples three dates at one offshore ERA5 point. Individual beaches and days can differ. The air cell includes sea. Code is MIT. Data reuse terms are described in NOTICE.md."
+authors:
+  - name: "Taza"
+    website: "https://taza.ae/"
+version: "1.0.0"
+date-released: "2026-12-27"
+repository-code: "https://github.com/taza-ae/dubai-sea-and-air-temperature"
+url: "https://github.com/taza-ae/dubai-sea-and-air-temperature"
+license: MIT
+keywords: ["Dubai", "data journalism", "ERA5", "sea temperature", "beaches", "seasonality"]

@@ -1,0 +1,89 @@
+{
+  "id": "dubai-sea-and-air-temperature",
+  "title": "How much warmer is the sea off Dubai in autumn at similar air temperatures?",
+  "edition": "1.0.0",
+  "coverage": "1981–2025",
+  "author": "Taza",
+  "author_url": "https://taza.ae/",
+  "source_url": "https://github.com/taza-ae/dubai-sea-and-air-temperature",
+  "credit": "Taza (https://taza.ae/), “How much warmer is the sea off Dubai in autumn at similar air temperatures?” v1.0.0. Data from Copernicus Climate Change Service · ERA5. https://github.com/taza-ae/dubai-sea-and-air-temperature/releases/tag/v1.0.0",
+  "provider": "Copernicus Climate Change Service · ERA5",
+  "license": "CC BY 4.0",
+  "terms": "https://github.com/taza-ae/dubai-sea-and-air-temperature/blob/main/NOTICE.md",
+  "summary": "In 37 years the closest spring and autumn months in Dubai had mean coastal air temperatures within 1 °C. The autumn sea estimate was warmer every time, by a median 3.60 °C.",
+  "context": "In all 45 Octobers the offshore estimate exceeded the coastal air mean. The reverse held in every April.",
+  "limitations": "Each monthly sea estimate samples three dates at one offshore ERA5 point. Individual beaches and days can differ. The air cell includes sea.",
+  "method": "Within each year compare March–May with September–November, choosing the pair closest in coastal air temperature before comparing their offshore sea estimates.",
+  "summary_ar": "في ٣٧ سنة تقاربت فيها حرارة الهواء بين شهري الربيع والخريف المختارين بفارق لا يتجاوز درجة مئوية، كان البحر قبالة دبي أدفأ في الخريف في كل مرة، وبلغ وسيط الفارق ٣٫٦ درجات مئوية.",
+  "rows": 540,
+  "csv": "https://taza-ae-dubai-data-desk.static.hf.space/dubai-sea-and-air-temperature/data.csv",
+  "json": "https://taza-ae-dubai-data-desk.static.hf.space/dubai-sea-and-air-temperature/records.json",
+  "schema": "https://taza-ae-dubai-data-desk.static.hf.space/dubai-sea-and-air-temperature/datapackage.json",
+  "chart": "https://taza-ae-dubai-data-desk.static.hf.space/dubai-sea-and-air-temperature/chart.png",
+  "svg": "https://taza-ae-dubai-data-desk.static.hf.space/dubai-sea-and-air-temperature/chart.svg",
+  "embed": "https://taza-ae-dubai-data-desk.static.hf.space/dubai-sea-and-air-temperature/embed.html",
+  "html": "<iframe title=\"How much warmer is the sea off Dubai in autumn at similar air temperatures?\" src=\"https://taza-ae-dubai-data-desk.static.hf.space/dubai-sea-and-air-temperature/embed.html\" width=\"100%\" height=\"720\" loading=\"lazy\" style=\"border:0\"></iframe>",
+  "inputs": "https://github.com/taza-ae/dubai-sea-and-air-temperature/blob/main/METHOD.md",
+  "headline": "In 37 years the closest spring and autumn months in Dubai had mean coastal air temperatures within 1 °C. The autumn sea estimate was warmer every time, by a median 3.60 °C.",
+  "doi": null,
+  "interactive": "https://taza-ae-dubai-data-desk.static.hf.space/dubai-sea-and-air-temperature/explore.html",
+  "notebook": "https://github.com/taza-ae/dubai-sea-and-air-temperature/blob/main/study.ipynb",
+  "supplementary_tables": [
+    {
+      "name": "calendar",
+      "path": "calendar.csv",
+      "rows": 84,
+      "fields": [
+        "first",
+        "last",
+        "month",
+        "years",
+        "sea_c",
+        "coast_air_c",
+        "gap_c",
+        "sea_warmer",
+        "sea_ge30",
+        "sea_ge31",
+        "sea_ge32",
+        "sea_ge33",
+        "sea_ge34"
+      ]
+    },
+    {
+      "name": "matched",
+      "path": "matched.csv",
+      "rows": 180,
+      "fields": [
+        "point",
+        "year",
+        "spring",
+        "autumn",
+        "spring_air_c",
+        "autumn_air_c",
+        "air_change_c",
+        "spring_sea_c",
+        "autumn_sea_c",
+        "sea_change_c"
+      ]
+    },
+    {
+      "name": "peaks",
+      "path": "peaks.csv",
+      "rows": 45,
+      "fields": [
+        "year",
+        "air_peak_month",
+        "sea_peak_month",
+        "lag_months",
+        "sea_peak_c",
+        "air_peak_c",
+        "sea_ge30",
+        "sea_ge31",
+        "sea_ge32",
+        "sea_ge33",
+        "sea_ge34"
+      ]
+    }
+  ],
+  "huggingface": "https://huggingface.co/datasets/taza-ae/dubai-sea-and-air-temperature"
+}

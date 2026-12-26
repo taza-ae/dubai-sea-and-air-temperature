@@ -1,0 +1,87 @@
+{
+  "name": "dubai-sea-and-air-temperature",
+  "title": "How much warmer is the sea off Dubai in autumn at similar air temperatures?",
+  "description": "In 37 years the closest spring and autumn months in Dubai had mean coastal air temperatures within 1 °C. The autumn sea estimate was warmer every time, by a median 3.60 °C. Each monthly sea estimate samples three dates at one offshore ERA5 point. Individual beaches and days can differ. The air cell includes sea.",
+  "homepage": "https://github.com/taza-ae/dubai-sea-and-air-temperature",
+  "version": "1.0.0",
+  "contributors": [
+    {
+      "title": "Taza",
+      "role": "author",
+      "path": "https://taza.ae/"
+    }
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "CC BY 4.0",
+      "path": "https://github.com/taza-ae/dubai-sea-and-air-temperature/blob/main/NOTICE.md"
+    }
+  ],
+  "resources": [
+    {
+      "name": "data",
+      "path": "data.csv",
+      "format": "csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Calendar year"
+          },
+          {
+            "name": "month",
+            "type": "integer",
+            "description": "Month, January = 1"
+          },
+          {
+            "name": "sea_c",
+            "type": "number",
+            "description": "Offshore three-sample sea surface estimate in °C"
+          },
+          {
+            "name": "coast_air_c",
+            "type": "number",
+            "description": "Coast mean air temperature in °C"
+          },
+          {
+            "name": "coast_west_air_c",
+            "type": "number",
+            "description": "West coast mean air temperature in °C"
+          },
+          {
+            "name": "inland_air_c",
+            "type": "number",
+            "description": "Inland mean air temperature in °C"
+          },
+          {
+            "name": "suburbs_air_c",
+            "type": "number",
+            "description": "Suburbs mean air temperature in °C"
+          },
+          {
+            "name": "sea_minus_air_c",
+            "type": "number",
+            "description": "Sea minus coast air temperature in °C"
+          }
+        ]
+      }
+    },
+    {
+      "name": "calendar",
+      "path": "calendar.csv",
+      "format": "csv"
+    },
+    {
+      "name": "matched",
+      "path": "matched.csv",
+      "format": "csv"
+    },
+    {
+      "name": "peaks",
+      "path": "peaks.csv",
+      "format": "csv"
+    }
+  ]
+}

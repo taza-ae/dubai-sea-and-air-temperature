@@ -1,0 +1,72 @@
+[
+  {
+    "name": "data",
+    "path": "data.csv",
+    "rows": 540,
+    "fields": [
+      "year",
+      "month",
+      "sea_c",
+      "coast_air_c",
+      "coast_west_air_c",
+      "inland_air_c",
+      "suburbs_air_c",
+      "sea_minus_air_c"
+    ]
+  },
+  {
+    "name": "calendar",
+    "path": "calendar.csv",
+    "rows": 84,
+    "fields": [
+      "first",
+      "last",
+      "month",
+      "years",
+      "sea_c",
+      "coast_air_c",
+      "gap_c",
+      "sea_warmer",
+      "sea_ge30",
+      "sea_ge31",
+      "sea_ge32",
+      "sea_ge33",
+      "sea_ge34"
+    ]
+  },
+  {
+    "name": "matched",
+    "path": "matched.csv",
+    "rows": 180,
+    "fields": [
+      "point",
+      "year",
+      "spring",
+      "autumn",
+      "spring_air_c",
+      "autumn_air_c",
+      "air_change_c",
+      "spring_sea_c",
+      "autumn_sea_c",
+      "sea_change_c"
+    ]
+  },
+  {
+    "name": "peaks",
+    "path": "peaks.csv",
+    "rows": 45,
+    "fields": [
+      "year",
+      "air_peak_month",
+      "sea_peak_month",
+      "lag_months",
+      "sea_peak_c",
+      "air_peak_c",
+      "sea_ge30",
+      "sea_ge31",
+      "sea_ge32",
+      "sea_ge33",
+      "sea_ge34"
+    ]
+  }
+]

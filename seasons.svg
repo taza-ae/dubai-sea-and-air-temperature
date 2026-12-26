@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="695" viewBox="0 0 1040 695" role="img" aria-labelledby="title desc">
+<title id="title">May and November have similar sea temperatures</title><desc id="desc">Average of the 45 estimates for each calendar month, in °C.</desc>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="44.00" y="43" font-size="17" fill="#006d68" text-anchor="start" font-weight="700">DUBAI     /     COASTAL AIR AND OFFSHORE WATER     •     1981–2025</text>
+<text x="44.00" y="95" font-size="37" fill="#132f3a" text-anchor="start" font-weight="700">May and November have similar sea temperatures</text>
+<text x="44.00" y="133" font-size="21" fill="#465e68" text-anchor="start" font-weight="400">Average of the 45 estimates for each calendar month, in °C.</text>
+<circle cx="52.00" cy="180.00" r="7" fill="#006d68"/>
+<text x="69.00" y="187" font-size="21" fill="#006d68" text-anchor="start" font-weight="700">Sea surface</text>
+<circle cx="313.00" cy="180.00" r="7" fill="#bb461e"/>
+<text x="330.00" y="187" font-size="21" fill="#bb461e" text-anchor="start" font-weight="700">Coastal air</text>
+<rect x="100.00" y="545.00" width="894.00" height="1" fill="#cbd8d8"/>
+<text x="83.00" y="551" font-size="19" fill="#465e68" text-anchor="end" font-weight="400">20°</text>
+<rect x="100.00" y="469.00" width="894.00" height="1" fill="#cbd8d8"/>
+<text x="83.00" y="475" font-size="19" fill="#465e68" text-anchor="end" font-weight="400">24°</text>
+<rect x="100.00" y="393.00" width="894.00" height="1" fill="#cbd8d8"/>
+<text x="83.00" y="399" font-size="19" fill="#465e68" text-anchor="end" font-weight="400">28°</text>
+<rect x="100.00" y="317.00" width="894.00" height="1" fill="#cbd8d8"/>
+<text x="83.00" y="323" font-size="19" fill="#465e68" text-anchor="end" font-weight="400">32°</text>
+<rect x="100.00" y="241.00" width="894.00" height="1" fill="#cbd8d8"/>
+<text x="83.00" y="247" font-size="19" fill="#465e68" text-anchor="end" font-weight="400">36°</text>
+<polyline points="119.00,497.79 197.00,513.04 275.00,494.44 353.00,446.41 431.00,383.88 509.00,327.66 587.00,298.19 665.00,285.73 743.00,297.14 821.00,325.74 899.00,383.58 977.00,447.55" fill="none" stroke="#006d68" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="119.00" cy="497.79" r="6" fill="#006d68"/>
+<text x="119.00" y="592" font-size="19" fill="#132f3a" text-anchor="middle" font-weight="400">Jan</text>
+<circle cx="197.00" cy="513.04" r="6" fill="#006d68"/>
+<text x="197.00" y="592" font-size="19" fill="#132f3a" text-anchor="middle" font-weight="400">Feb</text>
+<circle cx="275.00" cy="494.44" r="6" fill="#006d68"/>
+<text x="275.00" y="592" font-size="19" fill="#132f3a" text-anchor="middle" font-weight="400">Mar</text>
+<circle cx="353.00" cy="446.41" r="6" fill="#006d68"/>
+<text x="353.00" y="592" font-size="19" fill="#132f3a" text-anchor="middle" font-weight="400">Apr</text>
+<circle cx="431.00" cy="383.88" r="6" fill="#006d68"/>
+<text x="431.00" y="592" font-size="19" fill="#132f3a" text-anchor="middle" font-weight="400">May</text>
+<text x="431.00" y="420" font-size="21" fill="#006d68" text-anchor="middle" font-weight="700">28.48°</text>
+<circle cx="509.00" cy="327.66" r="6" fill="#006d68"/>
+<text x="509.00" y="592" font-size="19" fill="#132f3a" text-anchor="middle" font-weight="400">Jun</text>
+<circle cx="587.00" cy="298.19" r="6" fill="#006d68"/>
+<text x="587.00" y="592" font-size="19" fill="#132f3a" text-anchor="middle" font-weight="400">Jul</text>
+<circle cx="665.00" cy="285.73" r="6" fill="#006d68"/>
+<text x="665.00" y="592" font-size="19" fill="#132f3a" text-anchor="middle" font-weight="400">Aug</text>
+<circle cx="743.00" cy="297.14" r="6" fill="#006d68"/>
+<text x="743.00" y="592" font-size="19" fill="#132f3a" text-anchor="middle" font-weight="400">Sep</text>
+<circle cx="821.00" cy="325.74" r="6" fill="#006d68"/>
+<text x="821.00" y="592" font-size="19" fill="#132f3a" text-anchor="middle" font-weight="400">Oct</text>
+<circle cx="899.00" cy="383.58" r="6" fill="#006d68"/>
+<text x="899.00" y="592" font-size="19" fill="#132f3a" text-anchor="middle" font-weight="400">Nov</text>
+<text x="899.00" y="362" font-size="21" fill="#006d68" text-anchor="middle" font-weight="700">28.50°</text>
+<circle cx="977.00" cy="447.55" r="6" fill="#006d68"/>
+<text x="977.00" y="592" font-size="19" fill="#132f3a" text-anchor="middle" font-weight="400">Dec</text>
+<polyline points="119.00,547.49 197.00,533.05 275.00,488.84 353.00,418.37 431.00,342.23 509.00,299.25 587.00,265.38 665.00,261.82 743.00,300.51 821.00,356.86 899.00,434.12 977.00,509.00" fill="none" stroke="#bb461e" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="119.00" cy="547.49" r="6" fill="#bb461e"/>
+<circle cx="197.00" cy="533.05" r="6" fill="#bb461e"/>
+<circle cx="275.00" cy="488.84" r="6" fill="#bb461e"/>
+<circle cx="353.00" cy="418.37" r="6" fill="#bb461e"/>
+<circle cx="431.00" cy="342.23" r="6" fill="#bb461e"/>
+<circle cx="509.00" cy="299.25" r="6" fill="#bb461e"/>
+<circle cx="587.00" cy="265.38" r="6" fill="#bb461e"/>
+<circle cx="665.00" cy="261.82" r="6" fill="#bb461e"/>
+<circle cx="743.00" cy="300.51" r="6" fill="#bb461e"/>
+<circle cx="821.00" cy="356.86" r="6" fill="#bb461e"/>
+<circle cx="899.00" cy="434.12" r="6" fill="#bb461e"/>
+<circle cx="977.00" cy="509.00" r="6" fill="#bb461e"/>
+<text x="44.00" y="625" font-size="20" fill="#132f3a" text-anchor="start" font-weight="400">In May the air averages 30.67 °C. In November it averages 25.84 °C.</text>
+<rect x="44.00" y="638.00" width="952.00" height="1" fill="#cbd8d8"/>
+<text x="44.00" y="670" font-size="17" fill="#465e68" text-anchor="start" font-weight="400">Modified Copernicus Climate Change Service information 2026 · ERA5</text>
+<text x="996.00" y="670" font-size="19" fill="#006d68" text-anchor="end" font-weight="700">Taza · taza.ae</text>
+</g></svg>

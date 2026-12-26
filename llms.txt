@@ -1,0 +1,24 @@
+# How much warmer is the sea off Dubai in autumn at similar air temperatures?
+
+> In 37 years the closest spring and autumn months in Dubai had mean coastal air temperatures within 1 °C. The autumn sea estimate was warmer every time, by a median 3.60 °C.
+
+1981–2025
+
+In all 45 Octobers the offshore estimate exceeded the coastal air mean. The reverse held in every April.
+
+Within each year compare March–May with September–November, choosing the pair closest in coastal air temperature before comparing their offshore sea estimates.
+
+Each monthly sea estimate samples three dates at one offshore ERA5 point. Individual beaches and days can differ. The air cell includes sea.
+
+في ٣٧ سنة تقاربت فيها حرارة الهواء بين شهري الربيع والخريف المختارين بفارق لا يتجاوز درجة مئوية، كان البحر قبالة دبي أدفأ في الخريف في كل مرة، وبلغ وسيط الفارق ٣٫٦ درجات مئوية.
+
+## Citation
+Taza (https://taza.ae/), “How much warmer is the sea off Dubai in autumn at similar air temperatures?” v1.0.0. Data from Copernicus Climate Change Service · ERA5. https://github.com/taza-ae/dubai-sea-and-air-temperature/releases/tag/v1.0.0
+- [Full study](https://github.com/taza-ae/dubai-sea-and-air-temperature)
+- [Method](https://github.com/taza-ae/dubai-sea-and-air-temperature/blob/main/METHOD.md)
+- [Article and data rights](https://github.com/taza-ae/dubai-sea-and-air-temperature/blob/main/NOTICE.md)
+- [Interactive](https://taza-ae-dubai-data-desk.static.hf.space/dubai-sea-and-air-temperature/explore.html)
+- [CSV](https://taza-ae-dubai-data-desk.static.hf.space/dubai-sea-and-air-temperature/data.csv)
+- [JSON](https://taza-ae-dubai-data-desk.static.hf.space/dubai-sea-and-air-temperature/records.json)
+- [Schema](https://taza-ae-dubai-data-desk.static.hf.space/dubai-sea-and-air-temperature/datapackage.json)
+- [All tables](https://huggingface.co/datasets/taza-ae/dubai-sea-and-air-temperature)
