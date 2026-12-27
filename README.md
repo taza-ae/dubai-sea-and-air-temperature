@@ -1,8 +1,8 @@
-<p align="center"><a href="https://taza.ae/open-data/?utm_source=github&utm_medium=referral&utm_campaign=dubai-sea-and-air-temperature&utm_content=cover"><img src="cover.jpg" alt="In 37 years the closest spring and autumn months in Dubai had mean coastal air temperatures within 1 °C. The autumn sea estimate was warmer every time, by a median 3.60 °C." width="100%"></a></p>
+<p align="center"><a href="https://taza.ae/research/studies/dubai-sea-and-air-temperature/?utm_source=github&utm_medium=referral&utm_campaign=dubai-sea-and-air-temperature&utm_content=cover"><img src="cover.jpg" alt="In 37 years the closest spring and autumn months in Dubai had mean coastal air temperatures within 1 °C. The autumn sea estimate was warmer every time, by a median 3.60 °C." width="100%"></a></p>
 
 # How much warmer is the sea off Dubai in autumn at similar air temperatures?
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25669657.svg)](https://doi.org/10.5281/zenodo.25669657) &nbsp; **1981–2025** · [Taza Research](https://taza.ae/open-data/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25669657.svg)](https://doi.org/10.5281/zenodo.25669657) &nbsp; **1981–2025** · [Read the study on Taza](https://taza.ae/research/studies/dubai-sea-and-air-temperature/) · [Research library](https://taza.ae/research/studies/)
 
 **[Try the interactive comparison](https://taza-ae-dubai-data-desk.static.hf.space/dubai-sea-and-air-temperature/explore.html)** · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-sea-and-air-temperature) · [Notebook](study.ipynb) · [Source CSV](data.csv) · [Method](METHOD.md) · [العربية](#بالعربية)
 
