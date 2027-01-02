@@ -4,7 +4,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25669657.svg)](https://doi.org/10.5281/zenodo.25669657) &nbsp; **1981–2025** · [Read the study on Taza](https://taza.ae/research/studies/dubai-sea-and-air-temperature/) · [Research library](https://taza.ae/research/studies/)
 
-**[Try the interactive comparison](https://taza-ae-dubai-data-desk.static.hf.space/dubai-sea-and-air-temperature/explore.html)** · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-sea-and-air-temperature) · [Notebook](study.ipynb) · [Source CSV](data.csv) · [Method](METHOD.md) · [العربية](#بالعربية)
+**[Try the interactive comparison](https://taza.ae/research/desk/dubai-sea-and-air-temperature/explore.html)** · [Hugging Face](https://huggingface.co/datasets/taza-ae/dubai-sea-and-air-temperature) · [Notebook](study.ipynb) · [Source CSV](data.csv) · [Method](METHOD.md) · [العربية](#بالعربية)
 
 **Pick two months in Dubai with almost the same air temperature, one in spring and one in autumn. In 37 years with a match within 1 °C, the sea was warmer in autumn every time.** The median difference in the offshore estimates was **3.60 °C**.
 
@@ -136,10 +136,11 @@ Run `python3 build.py --check` from the extracted folder. [METHOD.md](METHOD.md)
 [Download the story metadata](story.json) for the key result, scope, limitations and attribution. Use the following HTML to publish a chart with a credit and a link to the interactive version.
 
 ```html
-<iframe title="How much warmer is the sea off Dubai in autumn at similar air temperatures?" src="https://taza-ae-dubai-data-desk.static.hf.space/dubai-sea-and-air-temperature/embed.html" width="100%" height="720" loading="lazy" style="border:0"></iframe>
+<iframe title="How much warmer is the sea off Dubai in autumn at similar air temperatures?" src="https://taza.ae/research/desk/dubai-sea-and-air-temperature/embed.html" width="100%" height="720" loading="lazy" referrerpolicy="no-referrer" style="border:0"></iframe>
+<p>Source · <a href="https://taza.ae/research/studies/dubai-sea-and-air-temperature/">Taza Research (taza.ae)</a> · How much warmer is the sea off Dubai in autumn at similar air temperatures?<br>Data from Copernicus Climate Change Service · ERA5.</p>
 ```
 
-> Taza (https://taza.ae/), “How much warmer is the sea off Dubai in autumn at similar air temperatures?” v1.0.0. Data from Copernicus Climate Change Service · ERA5. https://doi.org/10.5281/zenodo.25669657
+> [Taza Research (taza.ae)](https://taza.ae/research/studies/dubai-sea-and-air-temperature/), “How much warmer is the sea off Dubai in autumn at similar air temperatures?” v1.0.0. Data from Copernicus Climate Change Service · ERA5. https://doi.org/10.5281/zenodo.25669657
 
 [Data and artwork terms](NOTICE.md) · [Software licence](LICENSE) · [Citation](CITATION.cff) · [File checksums](SHA256SUMS)
 
